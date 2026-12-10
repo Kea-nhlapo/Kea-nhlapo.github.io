@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="port.css?v=6">
-  <script src="port.js?v=6" defer></script>
+  <link rel="stylesheet" href="port.css?v=7">
+  <script src="port.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -79,16 +79,9 @@
             <ul class="stack" aria-label="Mint Uptime Exchange technologies"><li>TypeScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>SSE</li><li>Vitest</li></ul>
             <div class="project-actions"><a href="https://kea-nhlapo.github.io/mint-uptime-guarantee/" target="_blank" rel="noreferrer">Live frontend</a><a href="https://github.com/Kea-nhlapo/mint-uptime-guarantee" target="_blank" rel="noreferrer">Source code</a></div>
           </div>
-          <figure class="diagram graphite cut" role="img" aria-label="Diagram: a machine signal enters a risk API, which coordinates approvals, inventory, and a work order">
-            <ol class="flow">
-              <li><span class="flow-step">machine signal</span><span class="flow-note">an alert comes in</span></li>
-              <li class="flow-core"><span class="flow-step">risk API</span><span class="flow-note">works out the cost</span></li>
-            </ol>
-            <ul class="branches">
-              <li><span>approval</span><strong>ops + finance</strong></li>
-              <li><span>inventory</span><strong>reserved</strong></li>
-              <li><span>work order</span><strong>scheduled</strong></li>
-            </ul>
+          <figure class="shot">
+            <img src="images/projects/mint-uptime.webp" width="1600" height="878" loading="lazy" decoding="async" alt="Mint Uptime dashboard showing 48 monitored machines, 8 active alerts, a fleet health chart for the week and risk signals for Conveyor Motor 04">
+            <figcaption>The operations dashboard, running locally as a frontend-only demo with sample data.</figcaption>
           </figure>
         </article>
 
@@ -97,14 +90,9 @@
             <h3>WattWise</h3>
             <p class="project-lead">Tracks household electricity use and links it to municipal fault reports and technician call-outs.</p>
           </div>
-          <figure class="pipeline-figure cut" role="img" aria-label="Diagram: a data pipeline from Arduino to a Python bridge, a FastAPI service and PostgreSQL">
-            <ol class="pipeline">
-              <li><strong>Arduino</strong><span>meter reading</span></li>
-              <li><strong>Python</strong><span>serial bridge</span></li>
-              <li><strong>FastAPI</strong><span>validation + routes</span></li>
-              <li><strong>Postgres</strong><span>usage + alerts</span></li>
-            </ol>
-            <p class="reading"><span class="reading-figure">2.84 <small>kW</small></span><span class="reading-label">sample reading</span></p>
+          <figure class="shot">
+            <img src="images/projects/wattwise.webp" width="1600" height="833" loading="lazy" decoding="async" alt="WattWise consumer dashboard showing 18.4 kWh used today, live power draw by appliance in a donut chart, and a Stage 2 load-shedding countdown">
+            <figcaption>The resident dashboard, running locally on mock data with the meter bridge offline.</figcaption>
           </figure>
           <div class="project-body">
             <p>An Arduino reads the meter and a small Python script sends the readings to a FastAPI service, which saves them in PostgreSQL. Residents, municipal teams and technicians each get their own flow in the API. If the hardware isn't connected, the frontend switches to mock data.</p>
@@ -120,16 +108,9 @@
         </article>
 
         <article class="project project--split project--flip">
-          <figure class="mapping" role="img" aria-label="Diagram: a road damage photo goes in, and a structured report comes out classified as high severity and routed to a roads department">
-            <div class="graphite cut pane">
-              <div class="pane-head"><span>request</span></div>
-              <dl class="pane-rows"><div><dt>image</dt><dd>image_024.jpg</dd></div><div><dt>model</dt><dd>Gemini</dd></div><div><dt>schema</dt><dd>Pydantic</dd></div></dl>
-            </div>
-            <div class="mapping-joint" aria-hidden="true"></div>
-            <div class="graphite cut pane">
-              <div class="pane-head"><span>report draft</span></div>
-              <dl class="pane-rows"><div><dt>class</dt><dd>road damage</dd></div><div><dt>severity</dt><dd>high</dd></div><div><dt>route</dt><dd>roads dept.</dd></div></dl>
-            </div>
+          <figure class="shot">
+            <img src="images/projects/civiclens.webp" width="1000" height="1040" loading="lazy" decoding="async" alt="CivicLens draft report marked high severity for road cracks, with the photo showing boxes around two areas of alligator cracking and a pothole">
+            <figcaption>A draft report from saved model results. Road photo: <a href="https://commons.wikimedia.org/wiki/File:Bache_ENP1.jpg" target="_blank" rel="noreferrer">Bache ENP1</a>, Wikimedia Commons, CC0.</figcaption>
           </figure>
           <div class="project-main">
             <h3>CivicLens AI</h3>
