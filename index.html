@@ -3,212 +3,201 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kea Nhlapo is a software developer in Kempton Park, Gauteng, working mostly on backends. Projects, experience, competitions and CV.">
-  <meta name="theme-color" content="#f9fafc">
-  <title>Kea Nhlapo | Backend Engineer</title>
+  <meta name="description" content="Kea Nhlapo is a backend developer in Kempton Park, South Africa. Explore his hackathon projects, work experience and CV.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Kea Nhlapo | Backend Developer</title>
   <script src="legacy-redirect.js"></script>
   <link rel="canonical" href="https://keanhlapo.site/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://keanhlapo.site/">
-  <meta property="og:title" content="Kea Nhlapo | Backend Engineer">
-  <meta property="og:description" content="Kea Nhlapo is a software developer in Kempton Park, Gauteng, working mostly on backends. Projects, experience, competitions and CV.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="port.css?v=7">
-  <script src="port.js?v=7" defer></script>
+  <meta property="og:title" content="Kea Nhlapo | Backend Developer">
+  <meta property="og:description" content="Backend projects, hackathon results and work experience from Kempton Park, South Africa.">
+  <link rel="icon" type="image/svg+xml" href="images/kn.svg">
+  <link rel="preload" href="fonts/Newsreader-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/DMSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="port.css?v=8">
+  <script src="port.js?v=8" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Primary navigation">
-      <a class="wordmark" href="#top" aria-label="Kea Nhlapo, back to top">Kea Nhlapo</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span>Menu</span><span class="menu-mark" aria-hidden="true"></span></button>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+    <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.58 22.02c.56.11.77-.24.77-.55v-2.16c-3.14.68-3.8-1.34-3.8-1.34-.51-1.31-1.26-1.66-1.26-1.66-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.22 3.29.93.1-.72.39-1.21.71-1.49-2.5-.29-5.14-1.25-5.14-5.58 0-1.23.44-2.24 1.16-3.03-.11-.28-.5-1.43.11-2.99 0 0 .95-.31 3.11 1.15a10.8 10.8 0 0 1 5.65 0c2.16-1.46 3.11-1.15 3.11-1.15.61 1.56.22 2.71.11 2.99a4.3 4.3 0 0 1 1.17 3.03c0 4.34-2.64 5.29-5.16 5.57.41.35.76 1.04.76 2.1v3.16c0 .31.2.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.5a1.9 1.9 0 0 0-1.9 1.9v17.2c0 1.1.85 1.9 1.9 1.9h17.2c1.1 0 1.9-.8 1.9-1.9V3.4c0-1.05-.8-1.9-1.9-1.9ZM7.8 9H4.6v10.2h3.2ZM6.2 3.95a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 0 0 0-3.72Zm6.7 5H9.88v10.28h3.18v-5.1c0-1.36.27-2.68 1.95-2.68 1.66 0 1.68 1.56 1.68 2.78v5h3.2v-5.62c0-2.78-.61-4.92-3.86-4.92-1.51 0-2.51.84-3.13 1.67Z"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></symbol>
+  </svg>
+
+  <header class="container">
+    <a class="signature" href="#top" aria-label="Kea Nhlapo, back to top">
+      <img src="images/kn.svg" width="138" height="84" alt="KN">
+    </a>
+    <nav aria-label="Main">
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/><path d="M5 5L19 19M5 19L19 5"/></svg>
+      </button>
       <div class="nav-links" id="nav-links">
-        <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a>
-        <a class="nav-external" href="https://github.com/Kea-nhlapo" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="#contact">Contact</a>
-        <a class="key key--small" href="Kea-Nhlapo-CV.pdf?v=2026-12-10" download="Kea-Nhlapo-CV.pdf">Download CV</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
       </div>
+      <a class="cv" href="Kea-Nhlapo-CV.pdf?v=54c2c9f7" download="Kea-Nhlapo-CV.pdf">
+        <svg aria-hidden="true"><use href="#icon-download"/></svg> Download CV
+      </a>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 id="hero-title">Hey, I'm Kea.<br> I build backends.</h1>
-          <p class="lead">I'm a software developer in Gauteng. I mostly work on APIs and the databases behind them.</p>
-          <div class="hero-actions">
-            <a class="key key--primary" href="#work">See my work</a>
-            <a class="key" href="https://www.linkedin.com/in/kea-nhlapo-9a4a49261" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
+  <main class="container" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Kea Nhlapo</h1>
+        <p>I’m a backend developer in Kempton Park, South&nbsp;Africa. Most of my projects start at hackathons.</p>
+        <div class="links">
+          <a href="https://github.com/Kea-nhlapo" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#icon-github"/></svg> GitHub</a>
+          <a href="https://www.linkedin.com/in/kea-nhlapo-9a4a49261" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg> LinkedIn</a>
         </div>
-        <figure class="hero-stage" aria-labelledby="profile-caption">
-          <canvas class="field" aria-hidden="true"></canvas>
-          <div class="graphite profile cut">
-            <div class="pane-head"><span id="profile-caption">backend_profile.json</span></div>
-<pre class="code"><code>{
-  <span class="k">"role"</span>: <span class="s">"Software developer"</span>,
-  <span class="k">"based_in"</span>: <span class="s">"Kempton Park, Gauteng"</span>,
-  <span class="k">"languages"</span>: [<span class="s">"Java"</span>, <span class="s">"Python"</span>, <span class="s">"TypeScript"</span>],
-  <span class="k">"data"</span>: <span class="s">"PostgreSQL"</span>,
-  <span class="k">"cloud"</span>: [<span class="s">"AWS"</span>, <span class="s">"Azure"</span>]
-}</code></pre>
-          </div>
-        </figure>
       </div>
+      <img class="skyline" src="images/johannesburg.svg" width="620" height="340" alt="Johannesburg skyline with the Nelson Mandela Bridge, Hillbrow Tower and Ponte City">
     </section>
 
-    <section class="work section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="head-split">
-          <h2 id="work-title">Some things I've built</h2>
-          <p class="lead">Hackathon projects, written up from the backend side.</p>
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected projects</h2>
+
+      <article class="project" id="wattwise" aria-labelledby="watt-title">
+        <a class="shot" href="images/projects/wattwise.webp" target="_blank" rel="noreferrer" aria-label="View the full WattWise screenshot">
+          <img src="images/projects/wattwise.webp" width="1600" height="833" alt="WattWise dashboard with electricity use by appliance, daily cost and the next load-shedding window">
+        </a>
+        <div class="project-copy">
+          <h3 id="watt-title">WattWise</h3>
+          <p>Residents can track their electricity use at home and report faults, even without a smartphone.</p>
+          <p>I wrote a Python script to send meter readings from an Arduino to FastAPI. That keeps the hardware code out of the API.</p>
+          <div class="links">
+            <button class="disclosure" type="button" aria-controls="watt-details" aria-describedby="watt-title" hidden>How it works</button>
+            <a href="https://github.com/wattwiseg13/wattwise" target="_blank" rel="noreferrer" aria-describedby="watt-title">Source code <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+          </div>
         </div>
+        <div class="notes" id="watt-details">
+          <div>
+            <h4>From meter to dashboard</h4>
+            <p>The script reads the Arduino’s serial output and sends readings over HTTP. The API saves them in PostgreSQL. The dashboard shown here uses sample readings so I can demonstrate it without a plugged-in meter.</p>
+          </div>
+          <div>
+            <h4>Reporting a fault</h4>
+            <p>A resident can log a problem through the app or a USSD-style menu. The municipal team sees the report on a map and can assign a technician to the job.</p>
+          </div>
+        </div>
+      </article>
 
-        <article class="project project--split">
-          <div class="project-main">
-            <h3>Mint Uptime Exchange</h3>
-            <p class="project-lead">Flags machines that are likely to fail and gets the repair approved and booked before production stops.</p>
-            <p>The backend works out what a breakdown would cost and gets sign-off from ops and finance. Then it reserves the parts and assigns a technician. Every repair runs through a 14-step workflow saved in the database, and Server-Sent Events push updates to the frontend.</p>
-            <dl class="decisions">
-              <div><dt>Data</dt><dd>Everything lives in PostgreSQL, from the machines and alerts to the work orders and the audit trail.</dd></div>
-              <div><dt>Control</dt><dd>Logins use JWTs. Each role's permissions come from the database and get checked on every request.</dd></div>
-            </dl>
-            <ul class="stack" aria-label="Mint Uptime Exchange technologies"><li>TypeScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>SSE</li><li>Vitest</li></ul>
-            <div class="project-actions"><a href="https://kea-nhlapo.github.io/mint-uptime-guarantee/" target="_blank" rel="noreferrer">Live frontend</a><a href="https://github.com/Kea-nhlapo/mint-uptime-guarantee" target="_blank" rel="noreferrer">Source code</a></div>
+      <article class="project" id="mint" aria-labelledby="mint-title">
+        <a class="shot" href="images/projects/mint-uptime.webp" target="_blank" rel="noreferrer" aria-label="View the full Mint Uptime Exchange screenshot">
+          <img src="images/projects/mint-uptime.webp" width="1600" height="878" loading="lazy" alt="Mint dashboard showing 48 monitored machines, 8 active alerts and a weekly fleet health chart">
+        </a>
+        <div class="project-copy">
+          <h3 id="mint-title">Mint Uptime Exchange</h3>
+          <p>When a machine looks likely to fail, Mint helps the factory get a repair approved and a technician booked.</p>
+          <p>I stored all 14 steps in PostgreSQL so the dashboard can show who approved a repair and what’s left to do.</p>
+          <div class="links">
+            <button class="disclosure" type="button" aria-controls="mint-details" aria-describedby="mint-title" hidden>How it works</button>
+            <a href="https://github.com/Kea-nhlapo/mint-uptime-guarantee" target="_blank" rel="noreferrer" aria-describedby="mint-title">Source code <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
           </div>
-          <figure class="shot">
-            <img src="images/projects/mint-uptime.webp" width="1600" height="878" loading="lazy" decoding="async" alt="Mint Uptime dashboard showing 48 monitored machines, 8 active alerts, a fleet health chart for the week and risk signals for Conveyor Motor 04">
-            <figcaption>The operations dashboard, running locally as a frontend-only demo with sample data.</figcaption>
-          </figure>
-        </article>
+        </div>
+        <div class="notes" id="mint-details">
+          <div>
+            <h4>Getting approval</h4>
+            <p>The Express API estimates the cost of a breakdown. Operations and finance each sign off on the repair. The API checks each person’s permissions in the database before recording their decision.</p>
+          </div>
+          <div>
+            <h4>Booking the repair</h4>
+            <p>Mint reserves the part, ranks available technicians and schedules a work order. Server-sent events update the team’s dashboard as each step finishes.</p>
+            <a href="https://kea-nhlapo.github.io/mint-uptime-guarantee/" target="_blank" rel="noreferrer">Try the dashboard with sample data <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+          </div>
+        </div>
+      </article>
 
-        <article class="project project--wide">
-          <div class="project-head">
-            <h3>WattWise</h3>
-            <p class="project-lead">Tracks household electricity use and links it to municipal fault reports and technician call-outs.</p>
+      <article class="project" id="civiclens" aria-labelledby="civic-title">
+        <a class="shot" href="images/projects/civiclens.webp" target="_blank" rel="noreferrer" aria-label="View the full CivicLens AI screenshot">
+          <img src="images/projects/civiclens.webp" width="1000" height="1040" loading="lazy" alt="CivicLens highlighting two patches of alligator cracking and a pothole on a road">
+        </a>
+        <div class="project-copy">
+          <h3 id="civic-title">CivicLens AI</h3>
+          <p>A resident can take a photo of a damaged road and review a report before sending it to the municipality.</p>
+          <p>Four models check for damage. The API ranks what they find by severity and drafts the report.</p>
+          <div class="links">
+            <button class="disclosure" type="button" aria-controls="civic-details" aria-describedby="civic-title" hidden>How it works</button>
+            <a href="https://github.com/Kea-nhlapo/civiclens-ai" target="_blank" rel="noreferrer" aria-describedby="civic-title">Source code <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
           </div>
-          <figure class="shot">
-            <img src="images/projects/wattwise.webp" width="1600" height="833" loading="lazy" decoding="async" alt="WattWise consumer dashboard showing 18.4 kWh used today, live power draw by appliance in a donut chart, and a Stage 2 load-shedding countdown">
-            <figcaption>The resident dashboard, running locally on mock data with the meter bridge offline.</figcaption>
-          </figure>
-          <div class="project-body">
-            <p>An Arduino reads the meter and a small Python script sends the readings to a FastAPI service, which saves them in PostgreSQL. Residents, municipal teams and technicians each get their own flow in the API. If the hardware isn't connected, the frontend switches to mock data.</p>
-            <dl class="decisions">
-              <div><dt>Pipeline</dt><dd>The Python bridge keeps the serial hardware code out of the web API. It just forwards readings over HTTP.</dd></div>
-              <div><dt>Access</dt><dd>There's a USSD-style flow too, so you can report a fault without a smartphone.</dd></div>
-            </dl>
-            <div class="project-foot">
-              <ul class="stack" aria-label="WattWise technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Arduino</li><li>React</li><li>TypeScript</li></ul>
-              <div class="project-actions"><a href="https://github.com/wattwiseg13/wattwise" target="_blank" rel="noreferrer">Source code</a></div>
-            </div>
+        </div>
+        <div class="notes" id="civic-details">
+          <div>
+            <h4>Checking the photo</h4>
+            <p>FastAPI runs four models with ONNX Runtime. When a model draws two boxes around the same pothole, the backend keeps the more confident detection so it doesn’t count the hole twice.</p>
+            <p class="credit">Road photo from <a href="https://commons.wikimedia.org/wiki/File:Bache_ENP1.jpg" target="_blank" rel="noreferrer">Wikimedia Commons</a> (CC0).</p>
           </div>
-        </article>
-
-        <article class="project project--split project--flip">
-          <figure class="shot">
-            <img src="images/projects/civiclens.webp" width="1000" height="1040" loading="lazy" decoding="async" alt="CivicLens draft report marked high severity for road cracks, with the photo showing boxes around two areas of alligator cracking and a pothole">
-            <figcaption>A draft report from saved model results. Road photo: <a href="https://commons.wikimedia.org/wiki/File:Bache_ENP1.jpg" target="_blank" rel="noreferrer">Bache ENP1</a>, Wikimedia Commons, CC0.</figcaption>
-          </figure>
-          <div class="project-main">
-            <h3>CivicLens AI</h3>
-            <p class="project-lead">Take a photo of something like road damage and it drafts a report for the municipality.</p>
-            <p>A FastAPI endpoint checks the photo, sends it to Gemini and makes sure the answer matches a Pydantic model. If Gemini fails or isn't set up, the app falls back to demo data and labels it as demo data.</p>
-            <dl class="decisions">
-              <div><dt>Boundary</dt><dd>Reports are drafts for a person to check. The app doesn't send anything to the municipality itself.</dd></div>
-              <div><dt>Failure mode</dt><dd>I can still demo it when Gemini is down, and nobody mistakes the fallback data for a real result.</dd></div>
-            </dl>
-            <ul class="stack" aria-label="CivicLens AI technologies"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>Gemini</li><li>Cloud Run</li><li>Pytest</li></ul>
-            <div class="project-actions"><a href="https://github.com/Kea-nhlapo/civiclens-ai" target="_blank" rel="noreferrer">Source code</a></div>
+          <div>
+            <h4>Deciding what comes first</h4>
+            <p>The number of potholes and how much of the photo they cover affect the severity rating. The most urgent issue leads the draft. The resident checks it and decides whether to submit it through the municipality’s own channel.</p>
           </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
-    <section class="experience band" id="experience" aria-labelledby="experience-title">
-      <div class="container rows-layout">
+    <div class="background">
+      <section id="experience" aria-labelledby="experience-title">
         <h2 id="experience-title">Experience</h2>
-        <ol class="timeline">
-          <li class="role"><time>Dec 2025 to Jul 2026</time><div><h3>Backend Developer (Team Lead)</h3><p class="role-company">Gimsoi (Pty) Ltd, Cape Town (remote)</p></div><p>Led the backend team on a production business app. I guided the technical decisions and the team's day-to-day work. Node.js, PostgreSQL, Docker and GitHub Actions.</p></li>
-          <li class="role"><time>Aug 2025 to Jul 2026</time><div><h3>Systems Development</h3><p class="role-company">Dynamic DNA, Johannesburg</p></div><p>Trained in C# and object-oriented programming, from requirements all the way to testing and release. I also did AI-assisted development and prompt engineering, plus Azure and networking fundamentals.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="competitions section" id="competitions" aria-labelledby="competitions-title">
-      <div class="container">
-        <div class="head-split">
-          <h2 id="competitions-title">Competitions</h2>
-          <p class="lead">Most of my projects start at hackathons. These are the results I'm proudest of.</p>
+        <div class="role">
+          <h3>Backend Team Lead at Gimsoi</h3>
+          <p class="dates">Dec 2025 – Jul 2026</p>
+          <p>I led the backend team on a production app built with Node.js and PostgreSQL. We used Docker and GitHub Actions for releases.</p>
         </div>
-        <ol class="results">
-          <li class="result is-lead"><span class="result-place">1st</span><div><h3>Dynatrace AWS GameDay</h3><p>Team win, Johannesburg, 2026</p></div></li>
-          <li class="result"><span class="result-place">Won 3&times;</span><div><h3>Youth Tech Expo G13 Hackathon</h3><p>Most recently in 2026</p></div></li>
-          <li class="result"><span class="result-place">4th</span><div><h3>Zindi Data Challenge</h3><p>Johannesburg, 2026</p></div></li>
-          <li class="result"><span class="result-place">4th</span><div><h3>Entelect Hackathon</h3></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="toolkit section" aria-labelledby="toolkit-title">
-      <div class="container">
-        <h2 id="toolkit-title">What I work with</h2>
-        <table class="tool-table">
-          <caption class="visually-hidden">Tools I use, by area</caption>
-          <thead><tr><th scope="col">Area</th><th scope="col">Tools</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Languages</th><td>Java, Python, JavaScript, TypeScript, SQL, C#, C++</td></tr>
-            <tr class="is-lead"><th scope="row">Backend</th><td>Spring Boot, FastAPI, Node.js, Express, REST API design, Prisma, PostgreSQL</td></tr>
-            <tr><th scope="row">Cloud &amp; DevOps</th><td>AWS, Microsoft Azure, Docker, Docker Compose, GitHub Actions, CI/CD, Zoho Catalyst, Linux, Git</td></tr>
-            <tr><th scope="row">Security</th><td>JWT authentication, role-based access control, CSRF protection, rate limiting, input validation</td></tr>
-            <tr><th scope="row">Other</th><td>Networking fundamentals, AI-assisted development, prompt engineering, API testing with Postman</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="about section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-copy">
-          <h2 id="about-title">I started coding at 16</h2>
-          <p>My first lines of code were HTML, CSS and Java on SoloLearn. These days I'm doing a BSc in Computing at UNISA and building backend projects on the side.</p>
-          <p>The bit I enjoy most is working close to the data, and figuring out why something broke when it does.</p>
+        <div class="role">
+          <h3>Systems Development at Dynamic DNA</h3>
+          <p class="dates">Aug 2025 – Jul 2026</p>
+          <p>I trained in C# and object-oriented programming, from working out requirements to testing and release.</p>
         </div>
-        <aside class="credentials" aria-labelledby="credentials-title">
-          <h3 id="credentials-title">BSc Computing</h3>
-          <p class="credential-school">University of South Africa, 2023 to 2027 (expected)</p>
-          <p class="credential-note">Coursework includes computer organisation, assembly language programming, C++, data structures and algorithms, and databases.</p>
-          <ul class="credential-list">
-            <li><span>Microsoft Certified: Azure Fundamentals (AZ-900)</span></li>
-          </ul>
-          <a class="text-link" href="https://www.linkedin.com/in/kea-nhlapo-9a4a49261" target="_blank" rel="noreferrer">More on LinkedIn</a>
-        </aside>
-      </div>
-    </section>
+      </section>
 
-    <section class="contact graphite" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-inner">
-        <h2 id="contact-title">Let's talk</h2>
-        <div class="contact-body">
-          <p>I'm open to backend roles, and always happy to connect with other devs.</p>
-          <div class="contact-links">
-            <a class="key key--primary" href="https://www.linkedin.com/in/kea-nhlapo-9a4a49261" target="_blank" rel="noreferrer">Message me on LinkedIn</a>
-            <a class="key key--dark" href="Kea-Nhlapo-CV.pdf?v=2026-12-10" download="Kea-Nhlapo-CV.pdf">Download my CV</a>
-            <a class="key key--dark" href="https://github.com/Kea-nhlapo" target="_blank" rel="noreferrer">My GitHub</a>
-          </div>
+      <section id="competitions" aria-labelledby="competitions-title">
+        <h2 id="competitions-title">Competitions</h2>
+        <ul class="results">
+          <li><span>1st</span><div><h3>Dynatrace AWS GameDay</h3><p>Team win in Johannesburg, 2026</p></div></li>
+          <li><span>3 wins</span><div><h3>Youth Tech Expo G13 Hackathon</h3><p>Most recent win in 2026</p></div></li>
+          <li><span>4th</span><div><h3>Zindi Data Challenge</h3><p>Johannesburg, 2026</p></div></li>
+          <li><span>4th</span><div><h3>Entelect Hackathon</h3></div></li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title">About me</h2>
+        <p>I started coding at 16 on SoloLearn. Now I’m studying for a BSc in Computing at UNISA and building backend projects between classes.</p>
+        <p>My favourite part is digging through the data to figure out why something broke.</p>
+        <p>I’m open to backend roles and always happy to talk shop.</p>
+        <div class="links" id="contact">
+          <a href="https://www.linkedin.com/in/kea-nhlapo-9a4a49261" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg> <span><span class="message">Message me on </span>LinkedIn</span></a>
+          <a class="cv" href="Kea-Nhlapo-CV.pdf?v=54c2c9f7" download="Kea-Nhlapo-CV.pdf" aria-label="Download CV"><svg aria-hidden="true"><use href="#icon-download"/></svg> CV</a>
+          <button class="disclosure" type="button" aria-controls="credentials" hidden>Skills &amp; education</button>
+        </div>
+      </div>
+      <img class="desk" src="images/desk.svg" loading="lazy" width="508" height="233" alt="A stack of books, a laptop showing a Kempton Park street and a steaming mug with a K on it">
+      <div class="notes" id="credentials">
+        <div>
+          <h3>What I work with</h3>
+          <p>My backend work spans Java and Spring Boot, Python and FastAPI, and TypeScript with Node.js, Express and Prisma. I use PostgreSQL for data storage.</p>
+          <p>I also work with C#, C++, Docker, GitHub Actions, AWS, Azure and Linux. I test APIs with Postman and use role-based access control to manage permissions.</p>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p>I expect to finish my BSc in Computing at the University of South Africa in 2029. My coursework includes data structures, algorithms, databases and computer organisation.</p>
+          <p>I earned my FETC in IT Systems Development (NQF Level 4, MICT SETA) in 2026. I also hold the Microsoft Azure Fundamentals certification (AZ-900).</p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p class="footer-mark">Thanks for visiting!</p>
-      <p class="footer-meta">&copy; <span id="year">2026</span> Kea Nhlapo. Built by hand, no framework.</p>
-      <a href="#top">Back to top</a>
-    </div>
+  <footer class="container">
+    <a class="signature" href="#top" aria-label="Kea Nhlapo, back to top"><img src="images/kn.svg" width="138" height="84" alt="KN"></a>
+    <p>© <span id="year">2026</span> Kea Nhlapo</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 </body>
 </html>
