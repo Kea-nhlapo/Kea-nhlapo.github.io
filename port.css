@@ -274,7 +274,6 @@ footer a:last-child { margin-left: auto; font-weight: 500; }
   .results p { font-size: .90625rem; }
   #contact { column-gap: 17px; font-size: .875rem; }
   .desk { margin-top: 28px; }
-  #credentials { grid-row: 2; }
   footer { margin-top: 38px; gap: 10px; font-size: .8125rem; }
   footer .signature { width: 41px; }
 }
